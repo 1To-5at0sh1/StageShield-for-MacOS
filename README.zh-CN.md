@@ -24,7 +24,7 @@
 
 ## 📦 下载与安装
 
-1. 前往 [Releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2F1To-5at0sh1%2FStageShield%2Freleases) 页面，下载最新的 **`StageShield-*-macOS-Universal.dmg`**（或 `.zip` / `.tar.gz`）。
+1. 前往 [Releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2F1To-5at0sh1%2FStageShield-for-MacOS%2Freleases) 页面，下载最新的 **`StageShield-*-macOS-Universal.dmg`**（或 `.zip` / `.tar.gz`）。
 2. 打开 `.dmg`，将 **StageShield.app** 拖入 **应用程序（Applications）**。
 3. 由于安装包目前采用 ad-hoc 本地签名（未经 Apple 付费公证），首次打开时 macOS 可能会弹出安全提示。请**右键点击应用 → 打开**，或在终端执行一次：
 
@@ -36,8 +36,8 @@ xattr -cr /Applications/StageShield.app
 
 ## 🔄 关于自动检查更新（需要填路径吗？）
 
-- **如果你是从 Releases 下载的安装包（`.dmg` / `.zip` / `.tar.gz`）**：云端打包时已经自动把仓库地址 `1To-5at0sh1/StageShield` 写进了程序里，**什么都不用填**即可自动每 24 小时检测一次新版本（无任何遥测数据），也可以随时手动点击检查。
-- **如果你是自己下载源码本地编译的**：如果设置里的更新仓库为空，在 **设置 → 常规** 中填入 `1To-5at0sh1/StageShield`（或你自己 Fork 仓库的 `用户名/仓库名` / 完整 GitHub 链接）即可开启更新检测。
+- **如果你是从 Releases 下载的安装包（`.dmg` / `.zip` / `.tar.gz`）**：云端打包时已经自动把仓库地址 `1To-5at0sh1/StageShield-for-MacOS` 写进了程序里，**什么都不用填**即可自动每 24 小时检测一次新版本（无任何遥测数据），也可以随时手动点击检查。
+- **如果你是自己下载源码本地编译的**：如果设置里的更新仓库为空，在 **设置 → 常规** 中填入 `1To-5at0sh1/StageShield-for-MacOS`（或你自己 Fork 仓库的 `用户名/仓库名` / 完整 GitHub 链接）即可开启更新检测。
 
 ---
 
@@ -54,7 +54,7 @@ bash build.sh --install
 如需在本地打包兼容 `arm64 + x86_64` 的 Universal `.dmg`、`.zip`、`.tar.gz` 及 `SHA256SUMS.txt`：
 
 ```bash
-GITHUB_REPO=1To-5at0sh1/StageShield bash build.sh --universal
+GITHUB_REPO=1To-5at0sh1/StageShield-for-MacOS bash build.sh --universal
 bash scripts/package_release.sh
 ```
 

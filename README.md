@@ -1,6 +1,6 @@
 # StageShield
 
-English | [简体中文](https://www.google.com/search?q=README.zh-CN.md)
+English | [简体中文](README.zh-CN.md)
 
 **StageShield** is a lightweight (< 1 MB), 100% native Swift menu-bar presentation & privacy shield for **macOS 13+** (Apple Silicon & Intel, zero Electron). It prepares your Mac for screen sharing, online meetings, and live stage presentations in a single click—keeping private chats, notifications, recent files, and secondary-screen speaker notes out of sight.
 
@@ -24,7 +24,7 @@ English | [简体中文](https://www.google.com/search?q=README.zh-CN.md)
 
 ## 📦 Download & Install
 
-1. Open the [Releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2F1To-5at0sh1%2FStageShield%2Freleases) page and download the latest **`StageShield-*-macOS-Universal.dmg`** (or `.zip` / `.tar.gz`).
+1. Open the [Releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2F1To-5at0sh1%2FStageShield-for-MacOS%2Freleases) page and download the latest **`StageShield-*-macOS-Universal.dmg`** (or `.zip` / `.tar.gz`).
 2. Open the `.dmg` and drag **StageShield.app** into **Applications**.
 3. Because StageShield is ad-hoc signed (not Apple-notarized), macOS may show an unidentified-developer warning on first launch. Either **Right-click → Open**, or run once in Terminal:
 
@@ -36,8 +36,8 @@ xattr -cr /Applications/StageShield.app
 
 ## 🔄 Automatic Updates (No Setup Required)
 
-- **If you downloaded from Releases (`.dmg` / `.zip` / `.tar.gz`)**: The repository path `1To-5at0sh1/StageShield` is already built into the app automatically. You **do not** need to fill in anything in Settings—StageShield checks GitHub Releases every 24 hours (zero telemetry) and lets you check manually anytime.
-- **If you compiled from source locally**: If the update repository field is empty, simply paste `1To-5at0sh1/StageShield` (or your own fork's `owner/repo` path / full GitHub URL) under **Settings → General**.
+- **If you downloaded from Releases (`.dmg` / `.zip` / `.tar.gz`)**: The repository path `1To-5at0sh1/StageShield-for-MacOS` is already built into the app automatically. You **do not** need to fill in anything in Settings—StageShield checks GitHub Releases every 24 hours (zero telemetry) and lets you check manually anytime.
+- **If you compiled from source locally**: If the update repository field is empty, simply paste `1To-5at0sh1/StageShield-for-MacOS` (or your own fork's `owner/repo` path / full GitHub URL) under **Settings → General**.
 
 ---
 
@@ -54,7 +54,7 @@ Or right-click **`一键编译安装.command`** in Finder and choose **Open**.
 To build a Universal (`arm64` + `x86_64`) package with `.dmg`, `.zip`, `.tar.gz`, and `SHA256SUMS.txt` locally:
 
 ```bash
-GITHUB_REPO=1To-5at0sh1/StageShield bash build.sh --universal
+GITHUB_REPO=1To-5at0sh1/StageShield-for-MacOS bash build.sh --universal
 bash scripts/package_release.sh
 ```
 

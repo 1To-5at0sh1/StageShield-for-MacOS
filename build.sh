@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 
 APP_NAME="StageShield"
 BUNDLE_ID="com.stageshield.app"
-GITHUB_REPO_DEFAULT="${GITHUB_REPO:-}"
+GITHUB_REPO_DEFAULT="${GITHUB_REPO:-1To-5at0sh1/StageShield-for-MacOS}"
 APP_VERSION_OVERRIDE="${APP_VERSION:-1.2.0}"
 BUILD_DIR="dist"
 APP_BUNDLE="${BUILD_DIR}/${APP_NAME}.app"
